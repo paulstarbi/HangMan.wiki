@@ -1,3 +1,2 @@
 Welcome to the HangMan wiki!
-
-![](https://github.com/paulstarbi/HangMan/blob/master/ArchDiagram.xml)
+![](https://github.com/paulstarbi/HangMan/blob/master/ArchDiagram.png)
